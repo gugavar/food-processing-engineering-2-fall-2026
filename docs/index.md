@@ -11,6 +11,8 @@
 
 ---
 
+- სემინარზე გარჩეული [წინა წლის FX გამოცდა](https://docs.google.com/document/d/1q89Xm1kHuqMYsk3TsvEYVYRH6t8sEqOt/edit?usp=drive_link&ouid=110148669605332798451&rtpof=true&sd=true)
+
 ### ლექცია 10 — ფსიქრომეტრია: ფსიქრომეტრიული დიაგრამა - დატენიანება, ტენის მოშორება, გათბობა და გაგრილება. 
 
 - 📊 [სლაიდები](https://drive.google.com/file/d/1gsfTJa2oqCEC0BRb7DRxEH-Lxvvd4jSt/view?usp=drive_link)
